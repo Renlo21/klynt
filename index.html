@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klynt: Code &amp; Text Editor for Android</title>
+<meta name="description" content="A fast, offline code and text editor for Android. No ads, no tracking, no internet.">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { color-scheme: dark; --bg:#181818; --panel:#222527; --text:#e4e7e9; --muted:#a2a8ac; --accent:#5cc63a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.6;
+         font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 62rem; margin: 0 auto; padding: 0 1.2rem; }
+  header { text-align: center; padding: 3rem 0 2rem; }
+  header img { width: 96px; height: 96px; border-radius: 20px; }
+  h1 { font-size: 2.2rem; margin: .8rem 0 .2rem; }
+  h2 { font-size: 1.15rem; margin: 0 0 .5rem; color: var(--accent); }
+  .lead { font-size: 1.15rem; margin: 0; }
+  .soon { display: inline-block; margin-top: 1.2rem; padding: .4rem 1rem; border: 1px solid var(--accent);
+          border-radius: 6px; color: var(--accent); }
+  .shots { display: flex; gap: 1rem; overflow-x: auto; padding: 1rem 0 1.5rem; }
+  .shots img { height: 460px; width: auto; border-radius: 10px; border: 1px solid #333; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); }
+  .card { background: var(--panel); border-radius: 10px; padding: 1.2rem; }
+  ul { margin: 0; padding-left: 1.1rem; }
+  footer { text-align: center; color: var(--muted); padding: 2.5rem 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img src="icon-512.png" alt="Klynt app icon">
+  <h1>Klynt</h1>
+  <p class="lead">A fast, offline code and text editor for Android.<br>No ads, no tracking, no internet.</p>
+  <span class="soon">Coming soon to Google Play</span>
+</header>
+
+<div class="shots">
+  <img src="01-editor-syntax-colors.png" alt="Editor showing syntax colors">
+  <img src="03-find-in-files.png" alt="Searching every file in a folder">
+  <img src="06-find-and-replace.png" alt="Find and replace">
+  <img src="07-theme-ember.png" alt="Ember theme">
+  <img src="08-theme-paper.png" alt="Light Paper theme">
+</div>
+
+<div class="cards">
+  <section class="card">
+    <h2>Room for your code</h2>
+    <p>Small tabs, compact buttons, pinch-to-zoom text and a fullscreen mode. Eight themes, dark and light.</p>
+  </section>
+  <section class="card">
+    <h2>Editing</h2>
+    <ul>
+      <li>Syntax colors for more than 25 languages and file types</li>
+      <li>Tabs, bookmarks and line tools</li>
+      <li>Auto-close brackets and quotes</li>
+      <li>Keyboard quick bar with the symbols code needs</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Find and replace</h2>
+    <ul>
+      <li>Whole word, match case and regular expressions</li>
+      <li>Replace in one tab or all open tabs</li>
+      <li>Find in files across a folder</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Folders and split view</h2>
+    <ul>
+      <li>Browse a folder in a slide-in file tree</li>
+      <li>Create, rename and delete files</li>
+      <li>Two files at once, on phones, tablets and foldables</li>
+    </ul>
+  </section>
+  <section class="card">
+    <h2>Private by design</h2>
+    <p>Klynt has no internet permission and collects nothing. Your files stay on your device.</p>
+  </section>
+  <section class="card">
+    <h2>Support</h2>
+    <p>Questions, bugs or ideas? Email <a href="mailto:ryntu.dev@gmail.com">ryntu.dev@gmail.com</a>.</p>
+  </section>
+</div>
+
+<footer>
+  <p><a href="https://renlo21.github.io/klynt-privacy/">Privacy policy</a></p>
+  <p>&copy; 2026 Ryntu</p>
+</footer>
+
+</div>
+</body>
+</html>
